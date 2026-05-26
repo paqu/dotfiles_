@@ -1,0 +1,16 @@
+*.swp
+*.swo
+.DS_Store
+
+# neovim
+nvim/lazy
+nvim/mason
+nvim/undo
+nvim/swap
+
+# zsh history
+.zsh_history
+
+# cache
+.cache
+.local
